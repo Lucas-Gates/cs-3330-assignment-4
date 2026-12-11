@@ -3,7 +3,9 @@ package edu.oop.guild.model;
 
 public enum PackageType {
 	//initializing enum constants
-	FOOD("Food"), POTION("potion"),ARTIFACT("artifact)");
+	//changing to match the test constraints
+
+	FOOD("Snack crate"), POTION("Potion case"),ARTIFACT("Ancient artifact");
 	private final String label; 
 	
 	//adding constructors 

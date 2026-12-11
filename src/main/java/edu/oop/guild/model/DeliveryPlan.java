@@ -10,8 +10,15 @@ public class DeliveryPlan {
 	private final int priceInCoins;
 	
 	//basic constructors 
+	// adding null pointer exceptions and illegal arg 
 	public DeliveryPlan(DeliveryRequest request,Creature courier,
 			String sealedLabel,int priceInCoins){
+		if (request == null || courier == null || sealedLabel == null) {
+            throw new NullPointerException();
+        }
+        if (sealedLabel.isBlank() || priceInCoins < 0) {
+            throw new IllegalArgumentException();
+        }
 		this.request = request;
 		this.courier = courier;
 		this.sealedLabel = sealedLabel;

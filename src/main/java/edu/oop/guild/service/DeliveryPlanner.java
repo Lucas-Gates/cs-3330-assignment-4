@@ -26,7 +26,7 @@ public class DeliveryPlanner {
     //builds, logs and returns a DeliveryPlan
     public DeliveryPlan plan(DeliveryRequest request) {
         if (request == null) {
-            throw new NullPointerException("You can't have a null requesy");
+            throw new NullPointerException("You can't have a null request");
         }
         Creature courier = factory.createCourier();
         if (!courier.canCarry(request)) {

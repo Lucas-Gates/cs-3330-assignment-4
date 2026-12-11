@@ -9,7 +9,15 @@ public class DeliveryRequest {
 	private final boolean fragile;
 	
 	//basic constructor
-	public DeliveryRequest(PackageType packageType,int weightKg, int distanceLeagues,RealmType destinationRealm,boolean fragile) {
+	// added null checks
+	public DeliveryRequest(PackageType packageType,int weightKg, 
+			int distanceLeagues,RealmType destinationRealm,boolean fragile) {
+		if (packageType == null || destinationRealm == null ) {
+            throw new NullPointerException();
+        }
+        if (weightKg <= 0 || distanceLeagues <= 0) {
+            throw new IllegalArgumentException();
+        }
 		this.packageType =  packageType;
 		this.weightKg = weightKg;
 		this.distanceLeagues = distanceLeagues;

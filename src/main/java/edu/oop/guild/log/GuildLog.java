@@ -15,13 +15,17 @@ public class GuildLog {
         return INSTANCE;
     }
     
-    //other contructor methods
+    //other contructor methods, adding null check
     public void record(String entry) {
+    	if (entry == null) {
+    		throw new NullPointerException();
+    	}
     	entries.add(entry);
     }
     
     public List<String> entries(){
-    	return entries;
+    	//return a copy of the entries to prevent the "sneaky edit"
+    	return List.copyOf(entries);
     }
     public void clear() {
     	entries.clear();

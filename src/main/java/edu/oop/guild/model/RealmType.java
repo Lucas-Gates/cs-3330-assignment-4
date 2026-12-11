@@ -2,7 +2,8 @@ package edu.oop.guild.model;
 
 public enum RealmType {
 	//initializing enum constants
-	SKY("sky"), UNDERGROUND("underground");
+	//changing to match the test constraints
+	SKY("Sky Kingdom"), UNDERGROUND("Underground Market");
 	private final String displayName;
 	
 	//adding constructors 
